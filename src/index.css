@@ -1,0 +1,142 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --sole-green-deep: #0F3D2E;
+    --sole-green-soft: #14493A;
+    --sole-gold: #E9D48B;
+    --sole-cream: #FDFBF5;
+    --sole-ink: #1A2E28;
+    --sole-santa-red: #C94A4A;
+  }
+
+  html {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    scroll-padding-top: 4.5rem;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Fraunces', Georgia, serif;
+  }
+
+  .font-script {
+    font-family: 'Satisfy', Georgia, cursive;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@keyframes gentle-bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-3px);
+  }
+}
+
+@keyframes soft-blink {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.88;
+    transform: scale(1.015);
+  }
+}
+
+@keyframes mascot-dance {
+  0%, 100% {
+    transform: translateX(0) translateY(0) rotate(0deg);
+  }
+  20% {
+    transform: translateX(2px) translateY(0) rotate(3deg);
+  }
+  40% {
+    transform: translateX(-2px) translateY(0) rotate(-3deg);
+  }
+  65% {
+    transform: translateX(0) translateY(0) rotate(0deg);
+  }
+  75% {
+    transform: translateX(0) translateY(-4px) rotate(2deg);
+  }
+  85% {
+    transform: translateX(0) translateY(0) rotate(-1deg);
+  }
+}
+
+@keyframes mascot-blink {
+  0%, 44%, 48%, 92%, 96%, 100% {
+    transform: scaleY(1);
+  }
+  46%, 94% {
+    transform: scaleY(0.12);
+  }
+}
+
+@keyframes snow-fall {
+  0% {
+    transform: translate3d(0, -10vh, 0);
+    opacity: 0;
+  }
+  12% {
+    opacity: 0.35;
+  }
+  88% {
+    opacity: 0.3;
+  }
+  100% {
+    transform: translate3d(18px, 105vh, 0);
+    opacity: 0;
+  }
+}
+
+@keyframes fairy-twinkle {
+  0%, 100% {
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 0.95;
+  }
+}
+
+.animate-gentle-bounce {
+  animation: gentle-bounce 2.6s ease-in-out infinite;
+}
+
+.animate-soft-blink {
+  animation: soft-blink 2s ease-in-out infinite;
+}
+
+.animate-mascot-dance {
+  animation: mascot-dance 3s ease-in-out infinite;
+}
+
+.animate-mascot-blink {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: mascot-blink 4.2s ease-in-out infinite;
+}
+
+.animate-snow-fall {
+  animation-name: snow-fall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+.animate-fairy-twinkle {
+  animation: fairy-twinkle 2.8s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

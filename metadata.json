@@ -1,0 +1,6 @@
+{
+  "name": "Solé Rooftop",
+  "description": "Restaurant Rooftop à Pointe-Noire — Cuisine, cocktails, planches à partager, livraison & soirées. We move. You relax.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
